@@ -1,0 +1,88 @@
+2026-12-11T08:55:01.160552Z  INFO tailwindcss_oxide::scanner: Provided sources:
+2026-12-11T08:55:01.161448Z  INFO tailwindcss_oxide::scanner: Source: PublicSourceEntry { base: "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku", pattern: "**/*", negated: false }
+2026-12-11T08:55:01.163280Z  INFO tailwindcss_oxide::scanner: Optimized sources:
+2026-12-11T08:55:01.163317Z  INFO tailwindcss_oxide::scanner: Source: Auto { base: "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku" }
+2026-12-11T08:55:01.166511Z  INFO discover_sources: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.166597Z  INFO discover_sources:walk_synchronous: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.188096Z  INFO discover_sources:walk_synchronous: tailwindcss_oxide::scanner: exit
+2026-12-11T08:55:01.189777Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-access-control\\references\\two-layer-pattern.md"
+2026-12-11T08:55:01.190014Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-access-control\\SKILL.md"
+2026-12-11T08:55:01.190191Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-agent-runner\\SKILL.md"
+2026-12-11T08:55:01.190431Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-ai-gateway\\SKILL.md"
+2026-12-11T08:55:01.190434Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-identity\\references\\authorization-and-sessions.md"
+2026-12-11T08:55:01.190571Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-identity\\SKILL.md"
+2026-12-11T08:55:01.190624Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-blobs\\SKILL.md"
+2026-12-11T08:55:01.190777Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-image-cdn\\references\\user-uploads.md"
+2026-12-11T08:55:01.190798Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-caching\\SKILL.md"
+2026-12-11T08:55:01.190921Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-image-cdn\\SKILL.md"
+2026-12-11T08:55:01.190971Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-config\\SKILL.md"
+2026-12-11T08:55:01.191066Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-mcp-servers\\references\\authentication.md"
+2026-12-11T08:55:01.191175Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-database\\references\\cli-commands.md"
+2026-12-11T08:55:01.191194Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-mcp-servers\\references\\connecting-clients.md"
+2026-12-11T08:55:01.191301Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-database\\references\\legacy-extension.md"
+2026-12-11T08:55:01.191314Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-mcp-servers\\references\\file-uploads.md"
+2026-12-11T08:55:01.191420Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-database\\references\\local-dev.md"
+2026-12-11T08:55:01.191440Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-mcp-servers\\SKILL.md"
+2026-12-11T08:55:01.191568Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-database\\references\\migration-from-extension.md"
+2026-12-11T08:55:01.191725Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-database\\references\\migrations.md"
+2026-12-11T08:55:01.191779Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-server\\SKILL.md"
+2026-12-11T08:55:01.191968Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.vscode\\mcp.json"
+2026-12-11T08:55:01.191966Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-database\\references\\operational-footguns.md"
+2026-12-11T08:55:01.192094Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\AGENTS.md"
+2026-12-11T08:55:01.192162Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-database\\SKILL.md"
+2026-12-11T08:55:01.192213Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\eslint.config.mjs"
+2026-12-11T08:55:01.192314Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\jsconfig.json"
+2026-12-11T08:55:01.192340Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-deploy\\references\\cli-commands.md"
+2026-12-11T08:55:01.192411Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\netlify.toml"
+2026-12-11T08:55:01.192467Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-deploy\\references\\deployment-patterns.md"
+2026-12-11T08:55:01.192512Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\next.config.mjs"
+2026-12-11T08:55:01.192594Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-deploy\\references\\netlify-toml.md"
+2026-12-11T08:55:01.192609Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\package.json"
+2026-12-11T08:55:01.192702Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\public\\animations\\kitten.riv"
+2026-12-11T08:55:01.192734Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-deploy\\SKILL.md"
+2026-12-11T08:55:01.192862Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\public\\images\\memories\\cat.jfif"
+2026-12-11T08:55:01.192903Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-edge-functions\\SKILL.md"
+2026-12-11T08:55:01.193058Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\public\\images\\room.jfif"
+2026-12-11T08:55:01.193116Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-forms\\SKILL.md"
+2026-12-11T08:55:01.193169Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\README.md"
+2026-12-11T08:55:01.193278Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\src\\app\\layout.js"
+2026-12-11T08:55:01.193285Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-frameworks\\references\\astro.md"
+2026-12-11T08:55:01.193378Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\src\\app\\page.js"
+2026-12-11T08:55:01.193417Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-frameworks\\references\\nextjs.md"
+2026-12-11T08:55:01.193568Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\src\\components\\BirthdayEnding.js"
+2026-12-11T08:55:01.193606Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-frameworks\\references\\nuxt.md"
+2026-12-11T08:55:01.193674Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\src\\components\\CozyRoom.js"
+2026-12-11T08:55:01.193724Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-frameworks\\references\\sveltekit.md"
+2026-12-11T08:55:01.193833Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\src\\components\\KittenCorner.js"
+2026-12-11T08:55:01.193934Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-frameworks\\references\\tanstack.md"
+2026-12-11T08:55:01.193953Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\src\\components\\OpenWhenSection.js"
+2026-12-11T08:55:01.194051Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-frameworks\\references\\vite.md"
+2026-12-11T08:55:01.194081Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\src\\components\\ParticleReveal.js"
+2026-12-11T08:55:01.194186Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\src\\components\\RainBackground.js"
+2026-12-11T08:55:01.194295Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-frameworks\\SKILL.md"
+2026-12-11T08:55:01.194304Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\src\\components\\WelcomeScreen.js"
+2026-12-11T08:55:01.194450Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-functions\\SKILL.md"
+2026-12-11T08:55:01.194504Z  INFO tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\.agents\\skills\\netlify-identity\\references\\advanced-patterns.md"
+2026-12-11T08:55:01.195164Z  INFO discover_sources: tailwindcss_oxide::scanner: exit
+2026-12-11T08:55:01.195209Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.195220Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.195234Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.212333Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2026-12-11T08:55:01.212527Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2026-12-11T08:55:01.212547Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.212553Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2026-12-11T08:55:01.212783Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "D:\\Chirag patel\\React apps\\portfolio\\happy_bday_akku\\src\\app\\globals.css"
+2026-12-11T08:55:01.212807Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2026-12-11T08:55:01.212817Z  INFO extract_candidates:extract_css_variables: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.212832Z  INFO extract_candidates:extract_css_variables:extract: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.213329Z  INFO extract_candidates:extract_css_variables:extract: tailwindcss_oxide::scanner: exit
+2026-12-11T08:55:01.213363Z  INFO extract_candidates:extract_css_variables: tailwindcss_oxide::scanner: exit
+2026-12-11T08:55:01.215135Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2026-12-11T08:55:01.218524Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.218549Z  INFO get_files:discover_sources: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.218556Z  INFO get_files:discover_sources: tailwindcss_oxide::scanner: exit
+2026-12-11T08:55:01.218689Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2026-12-11T08:55:01.221784Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.221827Z  INFO get_globs:discover_sources: tailwindcss_oxide::scanner: enter
+2026-12-11T08:55:01.221838Z  INFO get_globs:discover_sources: tailwindcss_oxide::scanner: exit
+2026-12-11T08:55:01.243243Z  INFO get_globs: tailwindcss_oxide::scanner: exit
